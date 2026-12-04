@@ -254,3 +254,9 @@ problem and the stack and set the requirements. The commits are under her accoun
 
 Apache-2.0. [`cmake/DownloadUserver.cmake`](cmake/DownloadUserver.cmake) comes from userver's
 `service_template` (Apache-2.0), and [`cmake/get_cpm.cmake`](cmake/get_cpm.cmake) from CPM.cmake (MIT).
+
+## Portfolio edition
+
+For this portfolio edition, OpenAI Codex assisted Yusuf Kula with provenance documentation and the removal of private contact details and any machine-local paths found in the copied history. Some commit IDs differ from the upstream history.
+
+[Source repository](https://github.com/chipontix/courier-shifts-userver)
